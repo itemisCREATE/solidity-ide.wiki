@@ -1,6 +1,6 @@
 1. Enter **as admin in the powershell**: `npm install -g --production windows-build-tools`
-1. run `yarn install`
 1. goto `theia`
+1. run `yarn install`
 1. run `npm install`
 1. goto `theia\app`
 1. run `yarn start`
