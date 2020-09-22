@@ -1,13 +1,7 @@
-1. Enter **as admin in the powershell**: `npm install -g --production windows-build-tools`
-1. goto `theia`
-1. run `yarn install`
-1. run `npm install`
-1. goto `theia\app`
-1. run `yarn start`
+1. goto `solidity-ide/extensions/vscode-theia`
+1. copy the generated vscode extension to the _plugins_-folder
+1. open commandline
+1. run `yarn`
+1. run `yarn theia build`
+1. run `yarn theia start ./my-workspace --hostname 0.0.0.0 --port 8080 --plugins=local-dir:./plugins`
 1. open `http://localhost:8080` in your browser
-
-_Optional Step_: install missing dependencies/programs and add them to the PATH variable in windows:
-* NodeJS 8
-* yarn per npm with the global flag(-g)
-* python(2?/3?)
-* .NET 2.(0?) SDK
